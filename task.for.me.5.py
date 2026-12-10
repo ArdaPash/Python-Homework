@@ -1,0 +1,10 @@
+n = int(input())
+numbers = input().split()
+for j in range(n):
+    numbers[j] = int(numbers[j])
+x = int(input())
+numbers.remove(x)
+i = int(input())
+removed = numbers.pop(i)
+print(removed)
+print(numbers)

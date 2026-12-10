@@ -107,3 +107,33 @@ stock = {"pen":5, "book": 0, "bag":0}
 for name in list(stock.keys():
      if stock[name] == 0:
     del stock[name]
+
+
+
+student = {"name": "katya", "grade": 4.8}
+class student:
+   def__init__(self,name,grade):
+   self.name 
+
+
+
+
+
+
+
+
+
+
+
+
+class car:
+   def__init__(self,model,color):
+   self.model = model
+   self.color = color
+   self.speed = 0
+
+   def paint(self, color):
+      self.color = color
+
+car = Car("Tesla", "White")
+car.paint("Blue")
